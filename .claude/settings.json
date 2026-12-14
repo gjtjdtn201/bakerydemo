@@ -31,10 +31,6 @@
       "Edit(/.claude/**)"
     ],
     "deny": [
-      "Bash(git push *)",
-      "PowerShell(git push *)",
-      "Bash(git * push *)",
-      "PowerShell(git * push *)",
       "Bash(git reset --hard*)",
       "PowerShell(git reset --hard*)",
       "Bash(git * reset --hard*)",
