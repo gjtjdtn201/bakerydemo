@@ -1,0 +1,177 @@
+{
+  "form": {
+    "번호": "K6-1",
+    "설명": "문의 폼 칸: 이름 · 종류 · 필수 · 기본값 · 선택지",
+    "원본_버그": null,
+    "값": {
+      "status": 200,
+      "title": "Wagtail demo bakery Contact Us",
+      "labels": [
+        [
+          "id_subject",
+          "Subject"
+        ],
+        [
+          "id_your_name",
+          "Your Name"
+        ],
+        [
+          "id_your_email",
+          "Your Email"
+        ],
+        [
+          "id_purpose",
+          "Purpose"
+        ],
+        [
+          "id_body",
+          "Body"
+        ]
+      ],
+      "controls": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "subject",
+          "id": "id_subject",
+          "value": null,
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "your_name",
+          "id": "id_your_name",
+          "value": null,
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "your_email",
+          "id": "id_your_email",
+          "value": "you@example.com",
+          "required": true
+        },
+        {
+          "tag": "select",
+          "name": "purpose",
+          "id": "id_purpose",
+          "required": false,
+          "options": [
+            [
+              "Comment",
+              "Comment",
+              false
+            ],
+            [
+              "Question",
+              "Question",
+              false
+            ],
+            [
+              "Feedback",
+              "Feedback",
+              false
+            ]
+          ]
+        },
+        {
+          "tag": "textarea",
+          "name": "body",
+          "id": "id_body",
+          "required": true
+        }
+      ],
+      "main_text": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What's on your mind?"
+    }
+  },
+  "submit_ok": {
+    "번호": "K6-2",
+    "설명": "문의를 보내면 감사 화면이 뜨고 저장되고 메일이 간다",
+    "원본_버그": null,
+    "값": {
+      "screen": {
+        "status": 200,
+        "title": "Wagtail demo bakery Contact Us",
+        "main": {
+          "text": "Contact Us Thanks! We've received your message and will get back to you shortly.",
+          "links": []
+        }
+      },
+      "submissions_before": 1,
+      "submissions_after": 2,
+      "saved": "{\"subject\": \"Hello\", \"your_name\": \"Test User\", \"your_email\": \"test@example.com\", \"purpose\": \"Question\", \"body\": \"Do you sell bread?\"}",
+      "mail": [
+        {
+          "subject": "Contact message from Wagtail Demo site",
+          "to": [
+            "us@example.com"
+          ],
+          "from": "you@example.com",
+          "body": "Subject: Hello\nYour Name: Test User\nYour Email: test@example.com\nPurpose: Question\nBody: Do you sell bread?"
+        }
+      ]
+    }
+  },
+  "submit_empty": {
+    "번호": "K6-3",
+    "설명": "빈 칸으로 보내면 오류가 뜨고 저장되지 않는다",
+    "원본_버그": "칸별 오류 문구는 없고 폼 위에 「This field is required.」 한 줄만 뜬다",
+    "값": {
+      "screen": {
+        "status": 200,
+        "title": "Wagtail demo bakery Contact Us",
+        "main": {
+          "text": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. This field is required. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What's on your mind?",
+          "links": []
+        }
+      },
+      "submissions_after": 1,
+      "mail": []
+    }
+  },
+  "submit_invalid": {
+    "번호": "K6-4",
+    "설명": "잘못된 이메일 · 목록에 없는 목적 값 · 한 칸만 채움",
+    "원본_버그": "저장은 되지 않지만 오류 문구가 하나도 뜨지 않고 폼만 다시 보인다(이메일 · 목적 값이 틀려도 마찬가지)",
+    "값": {
+      "bad_email": {
+        "screen": {
+          "status": 200,
+          "title": "Wagtail demo bakery Contact Us",
+          "main": {
+            "text": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * Do you sell bread? What's on your mind?",
+            "links": []
+          }
+        },
+        "submissions_after": 1,
+        "mail": 0
+      },
+      "bad_purpose": {
+        "screen": {
+          "status": 200,
+          "title": "Wagtail demo bakery Contact Us",
+          "main": {
+            "text": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * Do you sell bread? What's on your mind?",
+            "links": []
+          }
+        },
+        "submissions_after": 1,
+        "mail": 0
+      },
+      "blank_except_subject": {
+        "screen": {
+          "status": 200,
+          "title": "Wagtail demo bakery Contact Us",
+          "main": {
+            "text": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Question Feedback Body * What's on your mind?",
+            "links": []
+          }
+        },
+        "submissions_after": 1,
+        "mail": 0
+      }
+    }
+  }
+}

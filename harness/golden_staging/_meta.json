@@ -1,0 +1,12 @@
+{
+  "기준 태그": "legacy-start",
+  "기준 커밋": "8ffc78e85316bf5740eb689dbedebd2aa25a0e9b",
+  "캡처한 코드": "5ff85ae2557f37d30954549a98af145bc0314258",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3",
+  "항목 수": 32,
+  "원본 DB sha256(전)": "f69b5d0cc54fda17e5fbe3f8911648baef1f6231061663edddec6a1e25ca5917",
+  "원본 DB sha256(후)": "f69b5d0cc54fda17e5fbe3f8911648baef1f6231061663edddec6a1e25ca5917",
+  "원본 DB 그대로": true
+}

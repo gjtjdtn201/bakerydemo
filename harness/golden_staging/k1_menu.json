@@ -1,0 +1,281 @@
+{
+  "home_menu": {
+    "번호": "K1-1",
+    "설명": "홈의 위 메뉴: 항목 글 · 링크 · 순서(드롭다운 자식 포함)",
+    "원본_버그": null,
+    "값": {
+      "status": 200,
+      "menu": {
+        "text": "Breads Locations Blog Gallery Contact Us About",
+        "links": [
+          [
+            "Breads",
+            "/breads/"
+          ],
+          [
+            "Locations",
+            "/locations/"
+          ],
+          [
+            "Blog",
+            "/blog/"
+          ],
+          [
+            "Gallery",
+            "/gallery/"
+          ],
+          [
+            "Contact Us",
+            "/contact-us/"
+          ],
+          [
+            "About",
+            "/about/"
+          ]
+        ]
+      }
+    }
+  },
+  "menu_same_everywhere": {
+    "번호": "K1-2",
+    "설명": "모든 화면에서 위 메뉴가 홈과 같다",
+    "원본_버그": null,
+    "값": {
+      "/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/about/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/blog/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/breads/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/locations/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/contact-us/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/gallery/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/search/?q=bread": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/blog/tags/yeast/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/blog/wild-yeast/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/breads/anadama-bread/": {
+        "status": 200,
+        "menu_same_as_home": true
+      },
+      "/locations/new-york/": {
+        "status": 200,
+        "menu_same_as_home": true
+      }
+    }
+  },
+  "menu_links_open": {
+    "번호": "K1-3",
+    "설명": "위 메뉴 링크와 로고 링크를 열면 열린다(상태 · 제목)",
+    "원본_버그": null,
+    "값": {
+      "/": {
+        "status": 200,
+        "title": "Wagtail demo bakery Home",
+        "redirects": []
+      },
+      "/breads/": {
+        "status": 200,
+        "title": "Wagtail demo bakery Breads",
+        "redirects": []
+      },
+      "/locations/": {
+        "status": 200,
+        "title": "Wagtail demo bakery Locations",
+        "redirects": []
+      },
+      "/blog/": {
+        "status": 200,
+        "title": "Wagtail demo bakery Wagtail Bakeries Blog",
+        "redirects": []
+      },
+      "/gallery/": {
+        "status": 200,
+        "title": "Wagtail demo bakery Gallery",
+        "redirects": []
+      },
+      "/contact-us/": {
+        "status": 200,
+        "title": "Wagtail demo bakery Contact Us",
+        "redirects": []
+      },
+      "/about/": {
+        "status": 200,
+        "title": "Wagtail demo bakery About",
+        "redirects": []
+      }
+    }
+  },
+  "hamburger": {
+    "번호": "K1-4",
+    "설명": "☰ 단추가 가리키는 대상이 실제 메뉴 영역이다",
+    "원본_버그": null,
+    "값": {
+      "status": 200,
+      "buttons": [
+        {
+          "label": "Mobile menu",
+          "target": "#main-navigation",
+          "target_exists": true
+        }
+      ]
+    }
+  },
+  "home_page": {
+    "번호": "K1-5",
+    "설명": "홈 본문의 글과 링크",
+    "원본_버그": null,
+    "값": {
+      "status": 200,
+      "title": "Wagtail demo bakery Home",
+      "main": {
+        "text": "Welcome to the Wagtail Bakery! A sample site designed to demonstrate the capabilities of the Wagtail Content Management System. Learn more about Wagtail Our most excellent bread There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby. Breads Anadama Anpan Appam Arepa Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture. Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing. Locations Hof Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa … Reykjavik Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o … Vik Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow … Blog Tracking Wild Yeast Bread and Circuses The Great Icelandic Baking Show The Joy of (Baking) Soda The Greatest Thing Since Sliced Bread Desserts with Benefits",
+        "links": [
+          [
+            "Learn more about Wagtail",
+            "/about/"
+          ],
+          [
+            "",
+            "/breads/anadama-bread/"
+          ],
+          [
+            "Anadama",
+            "/breads/anadama-bread/"
+          ],
+          [
+            "",
+            "/breads/anpan/"
+          ],
+          [
+            "Anpan",
+            "/breads/anpan/"
+          ],
+          [
+            "",
+            "/breads/appam-hoppers/"
+          ],
+          [
+            "Appam",
+            "/breads/appam-hoppers/"
+          ],
+          [
+            "",
+            "/breads/arepa/"
+          ],
+          [
+            "Arepa",
+            "/breads/arepa/"
+          ],
+          [
+            "staple food",
+            "https://en.wikipedia.org/wiki/Staple_food"
+          ],
+          [
+            "dough",
+            "https://en.wikipedia.org/wiki/Dough"
+          ],
+          [
+            "flour",
+            "https://en.wikipedia.org/wiki/Flour"
+          ],
+          [
+            "water",
+            "https://en.wikipedia.org/wiki/Water"
+          ],
+          [
+            "baking",
+            "https://en.wikipedia.org/wiki/Baking"
+          ],
+          [
+            "agriculture",
+            "https://en.wikipedia.org/wiki/Agriculture#History"
+          ],
+          [
+            "leavened",
+            "https://en.wikipedia.org/wiki/Leaven"
+          ],
+          [
+            "sourdough",
+            "https://en.wikipedia.org/wiki/Sourdough"
+          ],
+          [
+            "",
+            "/locations/new-york/"
+          ],
+          [
+            "Hof",
+            "/locations/new-york/"
+          ],
+          [
+            "",
+            "/locations/reykjavik/"
+          ],
+          [
+            "Reykjavik",
+            "/locations/reykjavik/"
+          ],
+          [
+            "",
+            "/locations/london/"
+          ],
+          [
+            "Vik",
+            "/locations/london/"
+          ],
+          [
+            "Tracking Wild Yeast",
+            "/blog/wild-yeast/"
+          ],
+          [
+            "Bread and Circuses",
+            "/blog/bread-circuses/"
+          ],
+          [
+            "The Great Icelandic Baking Show",
+            "/blog/icelandic-baking/"
+          ],
+          [
+            "The Joy of (Baking) Soda",
+            "/blog/joy-baking-soda/"
+          ],
+          [
+            "The Greatest Thing Since Sliced Bread",
+            "/blog/sliced-bread/"
+          ],
+          [
+            "Desserts with Benefits",
+            "/blog/desserts-benefits/"
+          ]
+        ]
+      }
+    }
+  }
+}

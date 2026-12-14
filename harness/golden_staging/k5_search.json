@@ -1,0 +1,384 @@
+{
+  "results": {
+    "번호": "K5-1",
+    "설명": "검색하면 맞는 글 · 빵 · 매장이 나온다(질의마다 결과와 순서)",
+    "원본_버그": "결과 라벨이 글 「Blog post:」 · 매장 「Location:」인데 빵만 「Bread」(콜론 없음). 「circus」는 「Bread and Circuses」 글이 있어도 결과 없음, 「london」도 결과 없음",
+    "값": {
+      "bread": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+          "links": [
+            [
+              "Bagel",
+              "/breads/bagel/"
+            ],
+            [
+              "Black bread",
+              "/breads/black-bread/"
+            ],
+            [
+              "Bread and Circuses",
+              "/blog/bread-circuses/"
+            ],
+            [
+              "The Great Icelandic Baking Show",
+              "/blog/icelandic-baking/"
+            ],
+            [
+              "The Joy of (Baking) Soda",
+              "/blog/joy-baking-soda/"
+            ],
+            [
+              "The Greatest Thing Since Sliced Bread",
+              "/blog/sliced-bread/"
+            ]
+          ]
+        }
+      },
+      "london": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results No results found",
+          "links": []
+        }
+      },
+      "chocolate": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “chocolate” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: Desserts with Benefits",
+          "links": [
+            [
+              "Hof",
+              "/locations/new-york/"
+            ],
+            [
+              "Reykjavik",
+              "/locations/reykjavik/"
+            ],
+            [
+              "Vik",
+              "/locations/london/"
+            ],
+            [
+              "Selfoss",
+              "/locations/wellington/"
+            ],
+            [
+              "Höfn",
+              "/locations/hofn/"
+            ],
+            [
+              "Akranes",
+              "/locations/akranes/"
+            ],
+            [
+              "Desserts with Benefits",
+              "/blog/desserts-benefits/"
+            ]
+          ]
+        }
+      },
+      "circus": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results No results found",
+          "links": []
+        }
+      },
+      "baking": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “baking” Bread Bammy Blog post: Tracking Wild Yeast Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+          "links": [
+            [
+              "Bammy",
+              "/breads/bammy/"
+            ],
+            [
+              "Tracking Wild Yeast",
+              "/blog/wild-yeast/"
+            ],
+            [
+              "Bread and Circuses",
+              "/blog/bread-circuses/"
+            ],
+            [
+              "The Great Icelandic Baking Show",
+              "/blog/icelandic-baking/"
+            ],
+            [
+              "The Joy of (Baking) Soda",
+              "/blog/joy-baking-soda/"
+            ]
+          ]
+        }
+      },
+      "yeast": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “yeast” Blog post: Tracking Wild Yeast",
+          "links": [
+            [
+              "Tracking Wild Yeast",
+              "/blog/wild-yeast/"
+            ]
+          ]
+        }
+      },
+      "Reykjavik": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “Reykjavik” Location: Reykjavik",
+          "links": [
+            [
+              "Reykjavik",
+              "/locations/reykjavik/"
+            ]
+          ]
+        }
+      },
+      "soda": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “soda” Bread Bammy Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda",
+          "links": [
+            [
+              "Bammy",
+              "/breads/bammy/"
+            ],
+            [
+              "Bread and Circuses",
+              "/blog/bread-circuses/"
+            ],
+            [
+              "The Great Icelandic Baking Show",
+              "/blog/icelandic-baking/"
+            ],
+            [
+              "The Joy of (Baking) Soda",
+              "/blog/joy-baking-soda/"
+            ]
+          ]
+        }
+      },
+      "ICELANDIC": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “ICELANDIC” Blog post: The Great Icelandic Baking Show",
+          "links": [
+            [
+              "The Great Icelandic Baking Show",
+              "/blog/icelandic-baking/"
+            ]
+          ]
+        }
+      },
+      "Höfn": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “Höfn” Location: Höfn",
+          "links": [
+            [
+              "Höfn",
+              "/locations/hofn/"
+            ]
+          ]
+        }
+      },
+      "the": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “the” Blog post: Tracking Wild Yeast Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread Blog post: Desserts with Benefits",
+          "links": [
+            [
+              "Tracking Wild Yeast",
+              "/blog/wild-yeast/"
+            ],
+            [
+              "Bread and Circuses",
+              "/blog/bread-circuses/"
+            ],
+            [
+              "The Great Icelandic Baking Show",
+              "/blog/icelandic-baking/"
+            ],
+            [
+              "The Joy of (Baking) Soda",
+              "/blog/joy-baking-soda/"
+            ],
+            [
+              "The Greatest Thing Since Sliced Bread",
+              "/blog/sliced-bread/"
+            ],
+            [
+              "Desserts with Benefits",
+              "/blog/desserts-benefits/"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "empty_and_none": {
+    "번호": "K5-2",
+    "설명": "질의가 없거나 비었거나 결과가 없을 때의 문구",
+    "원본_버그": "공백만 넣은 검색(?q=%20%20)은 500 오류(AttributeError)로 끝난다",
+    "값": {
+      "": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You didn’t search for anything!",
+          "links": []
+        }
+      },
+      "?q=": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You didn’t search for anything!",
+          "links": []
+        }
+      },
+      "?q=zzzzqq": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results No results found",
+          "links": []
+        }
+      },
+      "?q=%20%20": {
+        "status": 500,
+        "title": "Internal server error",
+        "main": null,
+        "exception": "AttributeError"
+      },
+      "?q=%25": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results No results found",
+          "links": []
+        }
+      },
+      "?page=2&q=bread": {
+        "status": 200,
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+          "links": [
+            [
+              "Bagel",
+              "/breads/bagel/"
+            ],
+            [
+              "Black bread",
+              "/breads/black-bread/"
+            ],
+            [
+              "Bread and Circuses",
+              "/blog/bread-circuses/"
+            ],
+            [
+              "The Great Icelandic Baking Show",
+              "/blog/icelandic-baking/"
+            ],
+            [
+              "The Joy of (Baking) Soda",
+              "/blog/joy-baking-soda/"
+            ],
+            [
+              "The Greatest Thing Since Sliced Bread",
+              "/blog/sliced-bread/"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "header_form_target": {
+    "번호": "K5-3",
+    "설명": "머리말 검색창이 가는 주소(/search?q=…)로 검색해도 결과가 나온다",
+    "원본_버그": null,
+    "값": {
+      "london": {
+        "status": 200,
+        "redirects": [
+          [
+            "/search/?q=london",
+            301
+          ]
+        ],
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results No results found",
+          "links": []
+        }
+      },
+      "bread": {
+        "status": 200,
+        "redirects": [
+          [
+            "/search/?q=bread",
+            301
+          ]
+        ],
+        "title": "Wagtail demo bakery",
+        "main": {
+          "text": "Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+          "links": [
+            [
+              "Bagel",
+              "/breads/bagel/"
+            ],
+            [
+              "Black bread",
+              "/breads/black-bread/"
+            ],
+            [
+              "Bread and Circuses",
+              "/blog/bread-circuses/"
+            ],
+            [
+              "The Great Icelandic Baking Show",
+              "/blog/icelandic-baking/"
+            ],
+            [
+              "The Joy of (Baking) Soda",
+              "/blog/joy-baking-soda/"
+            ],
+            [
+              "The Greatest Thing Since Sliced Bread",
+              "/blog/sliced-bread/"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "query_log": {
+    "번호": "K5-4",
+    "설명": "검색하면 검색어 기록이 남는다(검색어별 누적 횟수)",
+    "원본_버그": null,
+    "값": {
+      "bread": 2,
+      "chocolate": 2,
+      "circus": 1,
+      "london": 3,
+      "newterm": 1
+    }
+  }
+}
